@@ -1,0 +1,24 @@
+Politician Grid — License
+
+Game code and puzzle data
+-------------------------
+Copyright (c) 2026 Lee Hyunsu. All rights reserved.
+
+You may play the games on this site in your web browser.
+You may not copy, modify, redistribute, or republish the game code or the
+puzzle data, in whole or in part, without prior written permission from the
+copyright holder.
+
+Portraits
+---------
+The portraits are not covered by the paragraph above. Each portrait remains
+under its own license: public domain, CC0, CC BY, CC BY-SA, or KOGL Type 1
+(공공누리 제1유형). The author, license, and source of every portrait are
+listed in the CREDITS file. Portraits were cropped and converted to grayscale.
+
+Fonts
+-----
+Pretendard (Korean edition) and Inter (English edition) are licensed under the
+SIL Open Font License, Version 1.1. The license texts are in fonts/:
+  fonts/OFL-Pretendard.txt
+  fonts/OFL-Inter.txt
